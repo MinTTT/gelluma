@@ -1,0 +1,9 @@
+numpy>=1.24,<3
+scipy>=1.11,<2
+pandas>=2.0,<4
+pillow>=10,<14
+matplotlib>=3.7,<4
+plotly>=5.18,<8
+streamlit>=1.50,<2
+# tests
+pytest>=7,<10

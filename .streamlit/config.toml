@@ -1,0 +1,13 @@
+[theme]
+primaryColor = "#7C3AED"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F6F4FA"
+textColor = "#25212B"
+font = "sans serif"
+
+[server]
+# Bind to localhost by default; choose explicit network exposure yourself.
+headless = true
+
+[browser]
+gatherUsageStats = false
