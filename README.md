@@ -11,7 +11,19 @@ GelLuma is an interactive, open-source gel-image quantification app for DNA samp
 
 The repository contains both the **Streamlit app** and the UI-independent **`gelquant` Python package** for scripted analysis.
 
-![GelLuma fragment-length analysis](docs/images/app-overview.png)
+## Application overview
+
+### Lane detection and marker assignment
+
+![GelLuma lane detection and marker assignment](docs/images/app-overview.png)
+
+Automatic well-row lane detection, editable lane geometry, marker-lane highlighting, and labelled ladder bands.
+
+### Fragment-length distribution analysis
+
+![GelLuma fragment-length distribution analysis](docs/images/distribution-analysis.png)
+
+Interactive per-lane distributions with mass/molar weighting, adjustable analysis windows, selectable lanes, shaded size regions, and region-level statistics. The same tab also provides cumulative distributions and virtual-gel/ridgeline views.
 
 ## Main functions
 
